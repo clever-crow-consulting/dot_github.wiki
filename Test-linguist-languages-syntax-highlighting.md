@@ -1,22 +1,19 @@
 Welcome to the dot_github wiki!
 
+```bash
+mongo inbox --eval 'db.stix.findOne({type:"obs"},{fts:0,data_0:0,cv:0,versions:0,tg:0,bin:0,ord:0,"data.hash":0,"data.summary":0,"data.ulid":0,created_on:0,created_by_username:0,"data.etlp":0,created_by_organization:0,created_by:0})' > out.bson
+```
 
-```xml
-<cybox:Observable id="example:Observable-db066ea1-925b-43df-a341-f513ece3ae94">
-  <cybox:Object id="example:Object-e0e87eef-6315-410f-8025-086968129f41">
-    <cybox:Properties xsi:type="EmailMessageObj:EmailMessageObjectType">
-      <EmailMessageObj:Header>
-        <EmailMessageObj:Subject>Syria strategic plans leaked</EmailMessageObj:Subject>
-      </EmailMessageObj:Header>
-    </cybox:Properties>
-    <cybox:Related_Objects>
-      <cybox:Related_Object id="example:Object-107a9290-30aa-4059-aa01-b441f6aa0cc6">
-        <cybox:Properties xsi:type="FileObject:FileObjectType">
-          <FileObject:File_Name>bombISIS.pdf</FileObject:File_Name>
-        </cybox:Properties>
-        <cybox:Relationship xsi:type="cyboxVocabs:ObjectRelationshipVocab-1.0">Contains</cybox:Relationship>
-      </cybox:Related_Object>
-    </cybox:Related_Objects>
-  </cybox:Object>
-</cybox:Observable>
+```json
+MongoDB shell version: 3.2.12
+connecting to: inbox
+{
+	"_id" : "nc4soltra:Observable-27994f4c-0252-4842-9d57-122c5ce3f924",
+	"data" : {
+		"edges" : {
+
+		},
+		"idns" : "http://nc4.soltra.com",
+		"api" : {
+			"object" : {
 ```
